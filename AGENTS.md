@@ -1,3 +1,11 @@
+## Project Configuration
+
+- **Language**: TypeScript
+- **Package Manager**: npm
+- **Add-ons**: prettier, eslint, tailwindcss, sveltekit-adapter, experimental
+
+---
+
 # Project guidance
 
 ## SvelteKit and Svelte 5
