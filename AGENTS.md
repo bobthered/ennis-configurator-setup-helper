@@ -12,7 +12,7 @@
 
 - Build the project with SvelteKit and use Svelte 5 conventions for new components and logic, including runes where reactive state or derived values are needed.
 - Extend the npm `sveltewind` package. Reuse its components, attachments, theming, and transitions wherever they apply.
-- Expose all UI components through `src/lib/components`. Import them from `$lib/components` in routes and other consumers.
+- Expose all UI components through `src/lib/components`. Import them from `#lib/components` in routes and other consumers.
 
 ## Components
 

@@ -1,3 +1,10 @@
+<script module lang="ts">
+	import { theme } from 'sveltewind/theme';
+	import { classic } from 'sveltewind/themes';
+
+	theme.set.theme(structuredClone(classic));
+</script>
+
 <script lang="ts">
 	import './layout.css';
 	import favicon from '#lib/assets/favicon.svg';
